@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 340" role="img" aria-labelledby="title">
+  <title id="title">SHA Kitchen Wares spinning seal logo</title>
+  <style>
+    .ring { transform-origin: 170px 170px; animation: spin 18s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .ring { animation: none; } }
+  </style>
+  <circle cx="170" cy="170" r="165" fill="#17238F"/>
+  <g class="ring">
+    <path id="seal-ring" d="M170 35a135 135 0 1 1-.1 0" fill="none"/>
+    <text font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#FFD600">
+      <textPath href="#seal-ring" textLength="835">WHOLESALE • RETAIL • GIFTS • STATIONERY • DTP CENTER •</textPath>
+    </text>
+  </g>
+  <circle cx="170" cy="170" r="110" fill="#FFD600"/>
+  <text x="170" y="200" text-anchor="middle" font-family="Arial, sans-serif" font-size="90" font-weight="800" fill="#17238F">SHA</text>
+</svg>
